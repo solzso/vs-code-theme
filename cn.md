@@ -1,0 +1,1 @@
+Number color of lilt x before : #FF38A2

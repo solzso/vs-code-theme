@@ -555,7 +555,7 @@
         "constant.numeric",
       ],
       "settings": {
-        "foreground": "#FF38A2"
+        "foreground": "#E6A1FF"
       }
     },
     {
@@ -1542,7 +1542,7 @@
       "foreground": "#ADE292"
     },
     "number": {
-      "foreground": "#FF38A2"
+      "foreground": "#E6A1FF"
     },
     "operator": {
       "foreground": "#CBE3E7"
